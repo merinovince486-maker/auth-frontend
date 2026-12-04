@@ -1,6 +1,6 @@
 // src/environment/environment.prod.ts
 export const environment = {
     production: true,
-    apiUrl: 'https://your-apu-url.com/api',
-    frontendUrl: 'https://your-frontend-url.com'
+    apiUrl: 'https://it-312.onrender.com',
+    frontendUrl: 'https://auth-frontend-jhl-zeta.vercel.app/'
 };
